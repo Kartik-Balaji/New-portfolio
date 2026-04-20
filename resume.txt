@@ -1,0 +1,42 @@
+Kartik Balajikb0863@srmist.edu.in +91 9963488694 GitHub LinkedIn
+Education
+SRM Institute of Science and Technology, Trichy 2023 – 2027
+B.Tech in Computer Science Engineering (Big Data Analytics)
+CGPA: 9.81 / 10
+Skills
+Programming: Python, C++, JavaScript (Node.js)
+Backend: REST APIs, Express.js, Backend System Design
+AI/ML: TensorFlow, Scikit-learn, Deep Learning, Computer Vision
+Databases: MySQL, MongoDB
+Tools: Docker, Git, GitHub, Power BI
+Cloud: AWS
+Experience
+Instamojo Jun 2024 – Sep 2024
+Data Scientist Intern
+•Built automated data processing workflows and dashboards, reducing analysis time by 30% and improving
+reporting efficiency
+•Developed data pipelines to transform raw datasets into actionable insights for business decision-making
+•Collaborated with cross-functional teams to translate requirements into scalable data solutions
+Projects
+AI-Powered Document Q&A System
+•Built a backend service using Node.js and Express to process and query large document sets efficiently
+•Designed REST APIs for document upload, processing, and retrieval, enabling seamless data access
+•Implemented a Retrieval-Augmented Generation (RAG) pipeline using FAISS and LLM APIs for contextual
+querying
+•Structured scalable endpoints to handle concurrent user requests and improve response performance
+•Containerized the application using Docker for consistent deployment and environment management
+Anemia Detection App (Winner – Protothon Hackathon 2025)
+•Built a CNN-based deep learning model using TensorFlow to detect anemia risk from medical images
+•Integrated backend inference logic to support real-time prediction and response handling
+•Developed a React Native interface for accessible and user-friendly health screening
+Stock Market Volatility Prediction System
+•Developed a hybrid GNN + TCN model to forecast volatility across 200+ stocks, improving prediction robustness
+•Built data pipelines and validation workflows using walk-forward testing for reliable model evaluation
+•Integrated sentiment analysis (FinBERT) to enhance contextual understanding of market conditions
+Data Wiping & Secure Erasure Tool
+•Engineered a secure data sanitization system using Go, implementing DoD 5220.22-M standards for reliability
+•Designed backend workflows to automate disk wiping processes and improve operational efficiency
+•Built a React-based dashboard for real-time monitoring and control of wipe operations
+Achievements
+•Winner – Protothon Hackathon 2025 (Anemia Detection App)
+•Top 10 Finalist – Noob Hackathon (Drug Prediction App)
